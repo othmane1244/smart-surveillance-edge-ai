@@ -53,7 +53,7 @@ aiofiles==24.1.0              # I/O fichiers async (streaming vidéo)
 # ------------------------------------------------------------
 # [6] Développement & Tests (non déployés sur RPi 5)
 # ------------------------------------------------------------
-pytest==8.3.3                 # Tests unitaires
+pytest==9.0.3                 # Tests unitaires
 pytest-asyncio==0.24.0        # Tests async (endpoints FastAPI)
 httpx==0.27.2                 # Client HTTP pour tester FastAPI (TestClient)
 python-jose[cryptography]==3.3.0  # JWT (auth future si besoin)
