@@ -8,7 +8,7 @@
 # [1] IA / Vision — Modèle et inférence
 # ------------------------------------------------------------
 ultralytics==8.3.161          # YOLO11n : entraînement, export PT→ONNX
-torch==2.7.1                  # Épinglé : les versions récentes exigent onnxscript pour l'export ONNX
+torch==2.13.0                  # Épinglé : les versions récentes exigent onnxscript pour l'export ONNX
 torchvision==0.22.1           # Version associée à torch 2.7.1
 onnx==1.16.2                  # Format ONNX standard (intermédiaire DFC)
 onnxruntime-directml>=1.19.0  # Inférence ONNX sur GPU via DirectML (Windows — RTX 5060, CUDA 13.x)
